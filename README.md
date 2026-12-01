@@ -2,8 +2,8 @@
 
 ### Email: nickmo3705@gmail.com
 
-#### About me
 ---
+#### About me
 - AI Engineer based in Shenzhen, China. Interested in systems programming, AI agent development, AI infrastructure (AI Infra), and LLM post-training. Committed to bringing AI to diverse industrial scenarios. A hands-on AI entrepreneur and a member of the Tsinghua University SIGS (Shenzhen International Graduate School) AI for Chip project team, currently driving the commercialization of AI for Chip in collaboration with fabless chip companies on NPU development.
 ---
 
