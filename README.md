@@ -2,11 +2,13 @@
 
 ### Email: nickmo3705@gmail.com
 
-AI Engineer based in Shenzhen, China. Interested in systems programming, AI agent development, AI infrastructure (AI Infra), and LLM post-training. Committed to bringing AI to diverse industrial scenarios. A hands-on AI entrepreneur and a member of the Tsinghua University SIGS (Shenzhen International Graduate School) AI for Chip project team, currently driving the commercialization of AI for Chip in collaboration with fabless chip companies on NPU development.
+#### About me
+---
+- AI Engineer based in Shenzhen, China. Interested in systems programming, AI agent development, AI infrastructure (AI Infra), and LLM post-training. Committed to bringing AI to diverse industrial scenarios. A hands-on AI entrepreneur and a member of the Tsinghua University SIGS (Shenzhen International Graduate School) AI for Chip project team, currently driving the commercialization of AI for Chip in collaboration with fabless chip companies on NPU development.
 ---
 
 #### Featured projects
-- **AI for Chip Design (closed-source / internal use) — An LLM-powered AI coding agent tailored for enterprise internal use in Verilog/EDA workflows. Automates RTL design, testbench generation, and EDA tool orchestration, with integrated PPA (Power, Performance, Area) optimization capabilities for hardware implementation, enabling an agentic development experience for hardware teams. Currently being commercialized as a product, with active collaboration with fabless chip companies on NPU (Neural Processing Unit) development. Actively exploring how to better serve chip design companies with AI products such as AI for Chip, and seeking practical implementation paths.
+- AI for Chip Design (closed-source / internal use) — An LLM-powered AI coding agent tailored for enterprise internal use in Verilog/EDA workflows. Automates RTL design, testbench generation, and EDA tool orchestration, with integrated PPA (Power, Performance, Area) optimization capabilities for hardware implementation, enabling an agentic development experience for hardware teams. Currently being commercialized as a product, with active collaboration with fabless chip companies on NPU (Neural Processing Unit) development. Actively exploring how to better serve chip design companies with AI products such as AI for Chip, and seeking practical implementation paths.
 
 ---
 
