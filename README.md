@@ -2,37 +2,21 @@
 
 ### Email: nickmo3705@gmail.com
 
-A backend-oriented developer based in Chongqing, China. Interested in systems programming, AI agent development.
-Currently learning Go and Node.js while building AI agents and backend systems with Python.
-
+AI Engineer based in Shenzhen, China. Interested in systems programming, AI agent development, AI infrastructure (AI Infra), and LLM post-training. Committed to bringing AI to diverse industrial scenarios. A hands-on AI entrepreneur and a member of the Tsinghua University SIGS (Shenzhen International Graduate School) AI for Chip project team, currently driving the commercialization of AI for Chip in collaboration with fabless chip companies on NPU development.
 ---
 
 #### Featured projects
-- **AI for Chip Desgin** *(closed-source / internal use)* — An LLM-powered AI coding agent tailored for enterprise internal use in Verilog/EDA workflows. Automates RTL design, testbench generation, and EDA tool orchestration, with integrated PPA (Power, Performance, Area) optimization capabilities for hardware implementation, enabling an agentic development experience for hardware teams.
+- **AI for Chip Design (closed-source / internal use) — An LLM-powered AI coding agent tailored for enterprise internal use in Verilog/EDA workflows. Automates RTL design, testbench generation, and EDA tool orchestration, with integrated PPA (Power, Performance, Area) optimization capabilities for hardware implementation, enabling an agentic development experience for hardware teams. Currently being commercialized as a product, with active collaboration with fabless chip companies on NPU (Neural Processing Unit) development. Actively exploring how to better serve chip design companies with AI products such as AI for Chip, and seeking practical implementation paths.
+
 ---
 
 #### Beyond the code
 
-Street dance & R&B — when I'm not debugging, I'm probably moving to a beat.
+Street dance & R&B — love dancing, keep learning.
 
 #### Areas I find interesting
 
-AI-assisted GPGPU design · AI agent simulation · Game security & reverse engineering · C++20 coroutines · Compiler construction · Autonomous driving systems
-
----
-
-#### Tech stack
-
-```text
-Languages       Python · Java · C++ · SQL                   Go · Node.js (learning)
-Backend         FastAPI · Quart (async)                     Django · Flask · Jersey
-C++ Libs        Qt6 · Boost.Asio · SDL2                     SFML
-ORM / Data      SQLAlchemy 2.0 (async) · Hibernate          Repository pattern · connection pooling
-Databases       MySQL · PostgreSQL · Redis                  ClickHouse
-Middleware      Kafka · Docker
-Infra & Tools   Linux · Git · CMake · Maven                 CI / shell scripting
-                ─── daily driver ───────────────────────     ─── have used ──────────
-```
+AI Infra · LLM post-training · AI for Chip (AI-assisted chip design) · NPU · AI product commercialization for chip design companies · AI-assisted GPGPU design · AI agent · Compiler construction · Autonomous driving systems
 
 ---
 
